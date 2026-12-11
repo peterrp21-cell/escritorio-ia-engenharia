@@ -2,7 +2,14 @@
 
 Skills e agentes que estou testando em projeto real, construindo em público. Cada pasta diz o que já foi testado e o que ainda não foi.
 
-## Conteúdo
-- [`skills-builder/`](skills-builder/): harness do projeto elétrico no AltoQi Builder + 12 skills, do DWG do arquiteto à entrega (PDF, DWG e lista de materiais em Excel). Testado num projeto pequeno; hidráulica ainda não.
+## ⚡ Harness do projeto elétrico no AltoQi Builder
+**[`skills-builder/`](skills-builder/)** · comece por [`builder-projeto-eletrico`](skills-builder/builder-projeto-eletrico/SKILL.md).
+
+Um roteiro de 10 fases que fez a IA (Claude Code) levar um projeto elétrico residencial do DWG do arquiteto até a entrega quase sozinha: lançou lâmpadas, tomadas, quadro, circuitos e entrada de serviço, processou até tudo ficar Ok e exportou prancha em PDF, DWG e lista de materiais em Excel.
+
+- 10 fases, cada uma com critério de pronto conferido
+- Portões onde a IA propõe e o engenheiro decide (potência, quadro, circuitos, lado da rua)
+- 12 skills de operação do Builder + verificador da entrega
+- Testado numa casa de ~40 m² com 9 circuitos. Hidráulica e prédios ainda não.
 
 Use por sua conta e confira tudo: a IA prepara, quem decide e assina é o engenheiro.
