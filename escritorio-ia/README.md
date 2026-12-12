@@ -23,9 +23,19 @@ DADOS        uma pasta por obra · registro de decisões · padrões do escritó
 | Módulo | Situação |
 |---|---|
 | Elétrica residencial no Builder | pronto e aberto em [`skills-builder/`](../skills-builder/) |
-| Hidráulica, sanitário, pluvial | em construção |
+| Hidráulica (água fria) no Builder | em validação na obra de teste: lançada, processada sem erro, ajustes finais |
+| Sanitário, pluvial | em construção |
 | Estrutural (Eberick) | depois |
 | Comercial, entrega, suporte à obra, financeiro | depois da engenharia |
+
+## Hidráulica: o que a prática ensinou até aqui
+- A rede nasce da caixa d'água, não dos pontos. Ponto solto em planta fica sem altura e sem aparelho.
+- A altura de cada trecho se decide antes de clicar. Tubo diagonal não existe.
+- Cada ambiente tem o seu registro de gaveta, para manutenção.
+- A entrada de água é uma rede própria, do hidrômetro até a caixa.
+- Depois de processar, cada aviso é conferido um a um. Pressão abaixo do necessário é decisão do engenheiro.
+
+O roteiro completo ainda está sendo validado; entra aqui quando estiver testado.
 
 ## Modelo de pasta da obra
 ```
